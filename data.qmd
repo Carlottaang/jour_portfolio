@@ -1,5 +1,5 @@
 ---
-title: "Data Journalism"
+title: "Data & Graphics"
 ---
 
 Inspired by the work of investigative journalists, I completed a data science minor while at Northwestern to give myself the skills necessary to uncover stories I wouldn't be able to find otherwise.
@@ -11,6 +11,8 @@ These are some projects I've completed for both data science and data journalism
 [Data science class project - download to view!](https://drive.google.com/file/d/1HA6NjUWc1GPIKK3U4Dsvo6ZG-NEXWP6x/view)
 
 [Data journalism class project - Cook County diversions program data](https://carlottaang76.quarto.pub/diversions-data-story/)
+
+[Locator map, created with Datawrapper](https://www.columbiamissourian.com/visuals/graphics/columbias-fourth-ward/html_dc4303ee-ba03-4c1c-9f3c-cc44a233be58.html)
 
 [The Daily Northwestern - campus-wide polling data](https://dailynorthwestern.com/2025/05/07/campus/poll-fall-and-now/)
 
