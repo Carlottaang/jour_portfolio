@@ -17,9 +17,7 @@ website:
       - href: photos.qmd
         text: Photojournalism
       - href: data.qmd
-        text: Data Journalism
-      - href: engagement.qmd
-        text: Engagement and Social Media
+        text: Data, Graphics & Social Media 
 
 format:
   html:
