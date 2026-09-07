@@ -6,7 +6,7 @@ about:
   links:
     - icon: twitter
       text: X / twitter 
-      href: https://x.com/carlottaang76
+      href: https://x.com/carlottaang76/all
     - icon: linkedin
       text: linkedin
       href: https://www.linkedin.com/in/carlotta-a-88a711245/
